@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #f1f1f1;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Selector de idioma - ESTILOS CORREGIDOS */
+.language-switcher {
+    display: flex;
+    justify-content: flex-end;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    /* Más margen inferior */
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 1px solid rgba(76, 201, 240, 0.3);
+}
+
+.lang-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ddd;
+    border: 1px solid #4cc9f0;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.lang-btn:hover {
+    background: rgba(76, 201, 240, 0.3);
+    transform: translateY(-2px);
+}
+
+.lang-btn.active {
+    background: #4cc9f0;
+    color: #16213e;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(76, 201, 240, 0.5);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(76, 201, 240, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #4cc9f0;
+}
+
+/* Estilos para la imagen del logo - Tamaño 64x64 */
+.logo-img {
+    width: 64px;
+    /* Ancho fijo de 64 píxeles */
+    height: 64px;
+    /* Alto fijo de 64 píxeles */
+    object-fit: contain;
+    /* Mantiene proporciones sin distorsión */
+    vertical-align: middle;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Ajuste para el contenedor del logo */
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+h2 {
+    color: #f1f1f1;
+    font-size: 1.8rem;
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 15px;
+    border-left: 4px solid #4cc9f0;
+}
+
+h3 {
+    color: #4cc9f0;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+}
+
+ul {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+strong {
+    color: #72efdd;
+}
+
+.update-date {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px dashed #4cc9f0;
+    color: #aaa;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 2.2rem;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+}
